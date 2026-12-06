@@ -1,5 +1,5 @@
 # Primary-health-care-and-access-to-breast-cancer-care
-This repository contains the code for the article on Primary health care and access to breast cancer care submitted to "The International Journal of Health Planning and Management".
+This repository contains the code for the article on 'Primary health care capacity and access to breast cancer care: Evidence from Brazil’s universal health system' submitted to "The International Journal of Health Planning and Management".
 
 Corresponding author: Prof. Alana Ramos da Silva  
 
