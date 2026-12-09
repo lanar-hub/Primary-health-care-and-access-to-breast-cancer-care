@@ -1363,6 +1363,18 @@ dados_5570 <- read_excel(
     pib_k   = pib_pc / 1000
   )
 
+#### TABLE 11.B (3585) 
+
+#dados_3585 <- read_excel(
+ # "SUPPLEMENTARY_DATASET.xlsx",
+#  sheet = "Panel_3585",
+ # na = c("", "NA", "...")
+#) %>%
+ # mutate(
+  #  gasto_k = gasto / 1000,
+   # pib_k   = pib_pc / 1000
+  #)
+
 ### PANDEMIC 2020-2021 (opcional)
 # dados_5570 <- dados_5570 %>%
 #   filter(!ANO_DIAGN %in% c(2020, 2021))
@@ -1491,6 +1503,7 @@ gerar_latex_table_a11 <- function(lista_modelos, tabela_res) {
 
 # 2. PAINEL COMPLETO (2015–2023) - BRASIL E MACRORREGIÕES
 
+library(fixest)
 modelos_ppml_todos <- rodar_ppml_brasil_regioes(dados_5570)
 
 etable(
